@@ -1,0 +1,41 @@
+{
+  "mlp_checkpoint": "typeprint_mlp.pt",
+  "fis_profile": "typeprint_fis.json",
+  "score_breakpoints": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "deviation_breakpoints": [
+    0.4683168704048688,
+    0.5937264247086688,
+    0.7470892675909635
+  ],
+  "output_breakpoints": [
+    0.0,
+    0.5,
+    1.0
+  ],
+  "output_grid_points": 1001,
+  "rules": {
+    "Low": {
+      "Low": "Reject",
+      "Medium": "Reject",
+      "High": "Reject"
+    },
+    "Medium": {
+      "Low": "Uncertain",
+      "Medium": "Uncertain",
+      "High": "Reject"
+    },
+    "High": {
+      "Low": "Accept",
+      "Medium": "Uncertain",
+      "High": "Uncertain"
+    }
+  },
+  "defuzzification": "centroid",
+  "reject_boundary": 0.3333333333333333,
+  "accept_boundary": 0.6666666666666666,
+  "uncertain_binary_prediction": 0
+}

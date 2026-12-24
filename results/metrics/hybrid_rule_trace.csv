@@ -1,0 +1,5 @@
+mlp_match,deviation,output,strength
+Medium,Low,Uncertain,0.10473620891571045
+Medium,Medium,Uncertain,0.10473620891571045
+High,Low,Accept,0.44251864862488594
+High,Medium,Uncertain,0.5574813513751141

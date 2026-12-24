@@ -1,0 +1,4 @@
+Model,Attempts per batch,Timed runs,Median batch time (ms),Median batch time / attempts (ms)
+MLP,200,5,0.49662499804981053,0.0024831249902490526
+Mamdani FIS,200,5,105.91108299558982,0.5295554149779491
+Hybrid,200,5,114.99949998687953,0.5749974999343976

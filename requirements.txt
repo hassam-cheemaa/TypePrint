@@ -1,0 +1,8 @@
+-r requirements-demo.txt
+jupyter
+matplotlib
+pandas
+scikit-fuzzy
+scikit-learn
+scipy
+torch
